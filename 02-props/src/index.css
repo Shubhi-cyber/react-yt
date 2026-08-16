@@ -1,0 +1,38 @@
+* {
+  margin : 0;
+  padding : 0;
+  box-sizing : border-box;
+  font-family : 'helvetica-neue';
+}
+
+html,body {
+  height : 100%;
+  width : 100%;
+}
+.card {
+  color: black;
+  border : 5px solid black;
+  padding : 20px;
+  text-align : center;
+  border-radius: 10px;
+  background-color: #555; 
+}
+
+.card button {
+  padding : 10px 20px;
+  background-color: grey;
+  color: black;
+  border-radius: 5px;
+}
+.card img{
+  height : 100px;
+  width : 100px;
+  object-fit : cover;
+  border-radius: 10px;
+}
+.parent {
+  padding : 20px;
+  display : flex;
+  flex-wrap : wrap;
+  gap : 2px;
+}
